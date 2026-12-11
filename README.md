@@ -136,3 +136,7 @@ filmpen_app.py      entry point for FilmPen.exe (filmpen.spec, build_exe.bat)
 - Pi Zero 2 W in a hot-shoe box: one Wi-Fi radio joins the camera, a USB dongle
   (or Bluetooth PAN) serves the gallery to your phone
 - `.cube` LUT import so you can use looks made in Resolve/Lightroom
+
+## Privacy
+
+Nothing you create is sent to a server: your data stays in your browser. Privacy policy: <https://dferreiramarques.github.io/filmpen/privacy.html>
